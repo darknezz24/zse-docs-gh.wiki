@@ -13,4 +13,6 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum (PHAR) przez społeczn
 ./phpDocumentator -d katalogKlas mojaDokumentacja
 
 Wynik# 
-<img width="761" alt="image" src="https://github.com/user-attachments/assets/cc370998-a7a9-4502-8187-448d4c4f1c6c" />
+
+<img width="752" alt="image" src="https://github.com/user-attachments/assets/3fc5adf3-55e0-442f-83ae-e817b95ad4c1" />
+
