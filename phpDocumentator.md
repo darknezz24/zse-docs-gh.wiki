@@ -1,6 +1,5 @@
 ### Strona: phpDocumentator
 
-```markdown
 # Narzędzie phpDocumentator
 
 **Link:** [https://www.phpdoc.org/](https://www.phpdoc.org/)
