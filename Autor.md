@@ -8,4 +8,4 @@
 **Telefon:** 789-456-123  
 **Szkoła:** ZSE, sala 201, 2 piętro
 
-**Link RtD:** [wstaw_URL_do_dokumentacji_RtD]
+**Link RtD:** [https://zse-4tphs-rtd.readthedocs.io/en/latest/]
