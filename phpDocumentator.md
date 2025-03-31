@@ -14,5 +14,4 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum (PHAR) przez społeczn
 
 Wynik# 
 
-<img width="752" alt="image" src="https://github.com/user-attachments/assets/3fc5adf3-55e0-442f-83ae-e817b95ad4c1" />
-
+![](https://github.com/user-attachments/assets/3fc5adf3-55e0-442f-83ae-e817b95ad4c1)
